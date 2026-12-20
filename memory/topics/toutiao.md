@@ -1,0 +1,11 @@
+# 今日头条「田园安享」 — detail
+
+Open before 头条 content, publishing, or account-state work. Muse is authorised to take over the account and publish for him （「你接管我的账号，你来发布」, 2026-12-20), superseding the earlier he-publishes plan.
+
+- Account: registered 2026-12-20, originally 「机智的海浪x」, personal, renamed 「田园安享」 (he confirmed the rename himself), bio 「退休回乡下，老两口的小院日常｜晒干货、腌酸菜、家常做法」, category 三农. At QR login 2026-12-20 02:11: 0 followers/0 works, Lv.0, no violations seen, security score 40. Track decided by him 2026-12-20 02:13: 田园三农+农产品做法 (not AI teaching/emotion/news); planned cadence 2 微头条/day plus a 做法图文 every other day for a 7-day data test.
+- Level/revenue: 微头条/文章创作收益 still locked after the first post published (page still prompts 发布1篇作品解锁作者等级； then platform assessment or 职业认证）. Recheck 2026-12-21 morning; if still locked, look for a manual application entry.
+- Published 2026-12-20: first 微头条 晒萝卜干改写 (117字， 3 JPGs, 引用AI ticked, 首发 unticked) ~10:11, passed review by ~10:25 （展现1/阅读1); second 微头条 腊肉算账 (30斤五花肉→19斤 angle, cropped image, 引用AI, no 首发） ~10:25, 审核中 at last check. An earlier first attempt that morning timed out on image upload and published nothing.
+- Division with 贴图号 agreed 2026-12-20 （「行」): same topic allowed, never the same piece copied. 贴图 = picture+emotion short copy. 头条微头条 = same topic, different angle （算账/争议/经验/讨论）, 200-300字， opening hook, 2-3 topics. 头条图文 = 800字+做法 long form, publish on Toutiao first and tick 首发 only if 贴图 has not/will not post the same piece within 72h. AI content ticks 引用AI, never claims 原创； false 首发 claims and batch templating risk credit-score deductions (per third-party summary of official rules, verify in backend).
+- 2026冬至 is 2026-12-22 in China (not 12-21) — 饺子 content moved to 12-22, 12-21 leads with 晒被子.
+- 12-21 pack `workspace/proactivity/toutiao-20261221/头条12月21日发稿包.md` approved by him 2026-12-20 （「明天头条按发稿包发，柿饼图文勾首发」) and scheduled: morning ~08:00 check 腊肉 review/first-post data/level-revenue unlock then 晒被子经验微头条； afternoon ~14:00 柿饼做法图文 with 首发+引用AI (do not force 首发 if the page warns conditions unmet); evening ~18:30 花生带壳/剥壳争议微头条 plus day summary. Images ready; 晒被子/花生 cropped to differ from 贴图 originals.
+- First-week pack: `workspace/proactivity/toutiao-first-20261220/头条首发包-田园三农.md` (rename/bio, first post, first 7 days of topics).
