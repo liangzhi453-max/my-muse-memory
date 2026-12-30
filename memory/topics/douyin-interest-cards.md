@@ -40,3 +40,10 @@ Prior baseline 2026-12-21 13:14: Cantonese pair 9,209/241/2/2/133 and 5,676/109/
 - WeChat mini-game 《便便挑战》 code prepared 2026-12-09 at ~/workspace/wechat-minigame-poop (personal-entity pure-ad route, rewarded-video revive + banner placeholders, share wired); awaiting his registration/备案/AppID/adUnitIds.
 - Queue noted 2026-12-09: 洗地毯 → 健身热量账本.
 - 2026-12-29: 《双喜临门刮刮乐》(`card_7724389986920909610_ext`, 个人页作品, code V19/V1.0.0) ONLINE — he slept through 12-28 confirm link, 12-29 morning 「刮刮乐帮我发布」→ new link → 「点了发布」→ audit; 14:20 check status=success, shareable=true, creation/sidebar/feed/search all 100, playable from personal page; QR `workspace/douyin-interest-cards/23-guaguale/.dycard/preview/card-share-qr.png`, audit-watch cron deleted. 个人页作品 first publish needs his browser 「确认发布」 click (~10min link); later edits CLI-publishable per subagent report. 12-29 09:00 broadcast (7-day 12-23–29, no clear new distribution): QQ7,551/232/86落地, 打工人3,388/42/29, 末日548/10/27, 人生439/18/25, football 385/46/275 (CTR ~11.9%), 粤语28/0, 歇后语12/0, 小人/坦克0曝光. This came from broadcast/audit-watch reports, recorded 2026-12-29.
+
+## 2026-12-30 update
+- 09:00播报近7天12-24~30：QQ7,965/252/落地83、打工人3,473/44/25、人生541/28/24、末日541/10/29、足球212/24/落地257与275两口径冲突未决（CTR约11.3%仍最强）、粤语26/0/4、歇后语12/0/1、小人0/0/11、坦克0/0/17；9张收藏/分享全0。QQ/打工人/人生逆窗口上涨=新分发。
+- 抖音小站已开通（用户截图+CLI access_granted=true，取代等审核）；经用户同意运行官方安装脚本，CLI 1.3.1/SDK 3.0.0已装、本人扫码授权（链接/代码不记录）。
+- 《足球点球大战》小站版12-30 12:27正式投稿赶首期截止：task_id 7724899331257780992，v0.0.7，publish_status已投稿，标题「足球点球大战，5球你能进几个？」带#抖音小站；每作品只能投一次不能换包，审核在创作者中心内容管理看，首期扶持问卷是否填写未确认。
+- 真机教训：预览码须同一申请/授权账号扫（登错号是黑屏主因之一）；人物外部图相对路径在真机失效，4图内嵌data URI恢复；initThreeLayer挂window。用户拒2D降级，投稿为3D深度版。
+- 捏捏乐：用户从国内外热门推荐选定，v1/v2判差远，迭代至袋装躺捏草莓v11（MIT开源软体二开经他两次明确同意；v10/v11碎裂为原理复刻非第3款原代码），捏橘猫差异化版做过又放弃回水果版；v11轻点整面裂揉两下全碎，22:58交付等判太脆与否，未发布，发布包已备。文件 workspace/douyin-interest-cards/nienie-v11-bag-playable.html。
